@@ -1,3 +1,5 @@
+# Utilise le toolkit du prof (github.com/PDE-Anonymous/toolkit) cloné dans ./toolkit, et un petit module 'stub' (voir src/stub/).
+# Usage : python3 src/generer_toolkit_burgers_N1024.py <debut> [<debut2> ...]  (300 trajectoires par morceau)
 import sys, time, numpy as np
 sys.path.insert(0,'stub'); sys.path.insert(0,'toolkit')
 import fpde_solver as fs

@@ -18,7 +18,7 @@ Le contexte complet (sujet, article, plan) est dans CLAUDE.md.
 
 ## Ce qui n'est pas dans ce dépôt
 - **Données** (`data/`, ~200 Mo) : gardées dans le Drive (`MLDM_donnees`). Regénérables avec
-  `src/generer_donnees.py` (nos données tâche 2) et `src/generer_toolkit_burgers_N256.py` / `_N1024.py`
+  `src/generer_donnees.py`, `src/generer_burgers_choc*.py` (nos données tâche 2) et `src/generer_toolkit_burgers_N256.py` / `_N1024.py`
   (Burgers ν = 0,01 avec le toolkit du prof). Les données des auteurs (`burgers_data_R10.mat`, ν = 0,001)
   se téléchargent depuis leur dépôt.
 - **Code des auteurs** : https://github.com/FaresBMehouachi/delNO (Mehouachi & Jabari, ICML 2026).
