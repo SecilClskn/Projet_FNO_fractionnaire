@@ -106,6 +106,7 @@ On ne retrouve pas le +16,3 % de l'article ni le +7,7 % de leur Notebook 3 (en c
 - Après chaque test : ajouter les lignes dans `results/resultats.csv`
   (date, etape, dataset, modele, epochs, bruit, graine, params_k, erreur_test_pct, betas)
   et une entrée dans le journal de bord.
+- Sauvegarde GitHub (public, sans les données ni docs/ ni external/) : https://github.com/SecilClskn/Projet_FNO_fractionnaire
 - Docs en ligne : Journal de bord https://claude.ai/artifact/T5rPnCq3Mnt8Mk84561m6V ;
   Résumé pour le binôme https://claude.ai/artifact/DYX9KkWf1hB8KUGi5qM3Qc ;
   Slides 1re présentation https://claude.ai/artifact/4UhtQkTfCnd6qphAMpRDPv ;
