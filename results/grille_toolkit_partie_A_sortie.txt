@@ -1,0 +1,372 @@
+
+>>> σ = 0.0 | 128 points | FNO seul | graine 42
+11:46:02 | INFO | Epoch  100/500: loss=0.023964
+INFO:DELFNO:Epoch  100/500: loss=0.023964
+11:48:00 | INFO | Epoch  200/500: loss=0.012378
+INFO:DELFNO:Epoch  200/500: loss=0.012378
+11:50:00 | INFO | Epoch  300/500: loss=0.006430
+INFO:DELFNO:Epoch  300/500: loss=0.006430
+11:51:58 | INFO | Epoch  400/500: loss=0.002062
+INFO:DELFNO:Epoch  400/500: loss=0.002062
+11:53:59 | INFO | Epoch  500/500: loss=0.001017
+INFO:DELFNO:Epoch  500/500: loss=0.001017
+    test propre 0.999 % | test bruité 0.999 % | β  | s  | morte : aucune  (sauvegardé)
+
+>>> σ = 0.0 | 128 points | Entiers figés (1 ; 2) | graine 42
+11:56:22 | INFO | Epoch  100/500: loss=0.024456, β=[1.0000, 2.0000], scale=[0.0000, 0.2021]
+INFO:DELFNO:Epoch  100/500: loss=0.024456, β=[1.0000, 2.0000], scale=[0.0000, 0.2021]
+11:58:45 | INFO | Epoch  200/500: loss=0.012325, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  200/500: loss=0.012325, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+12:01:07 | INFO | Epoch  300/500: loss=0.006422, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  300/500: loss=0.006422, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+12:03:29 | INFO | Epoch  400/500: loss=0.002000, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  400/500: loss=0.002000, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+12:05:51 | INFO | Epoch  500/500: loss=0.001036, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  500/500: loss=0.001036, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+    test propre 0.974 % | test bruité 0.974 % | β 1.000;2.000 | s 0.000;0.000 | morte : D1;D2  (sauvegardé)
+
+>>> σ = 0.0 | 128 points | β appris | graine 42
+12:08:48 | INFO | Epoch  100/500: loss=0.024346, β=[1.6402, 1.9632], scale=[0.1737, 0.0000]
+INFO:DELFNO:Epoch  100/500: loss=0.024346, β=[1.6402, 1.9632], scale=[0.1737, 0.0000]
+12:11:45 | INFO | Epoch  200/500: loss=0.013634, β=[2.9373, 1.9632], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  200/500: loss=0.013634, β=[2.9373, 1.9632], scale=[0.0000, 0.0000]
+12:14:43 | INFO | Epoch  300/500: loss=0.006767, β=[2.9373, 1.9632], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  300/500: loss=0.006767, β=[2.9373, 1.9632], scale=[0.0000, 0.0000]
+12:17:38 | INFO | Epoch  400/500: loss=0.002151, β=[2.9373, 1.9632], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  400/500: loss=0.002151, β=[2.9373, 1.9632], scale=[0.0000, 0.0000]
+12:20:33 | INFO | Epoch  500/500: loss=0.001035, β=[2.9373, 1.9632], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  500/500: loss=0.001035, β=[2.9373, 1.9632], scale=[0.0000, 0.0000]
+    test propre 0.970 % | test bruité 0.970 % | β 2.937;1.963 | s 0.000;0.000 | morte : D1;D2  (sauvegardé)
+
+>>> σ = 0.0 | 128 points | FNO seul | graine 108
+12:22:28 | INFO | Epoch  100/500: loss=0.021029
+INFO:DELFNO:Epoch  100/500: loss=0.021029
+12:24:25 | INFO | Epoch  200/500: loss=0.014854
+INFO:DELFNO:Epoch  200/500: loss=0.014854
+12:26:21 | INFO | Epoch  300/500: loss=0.004822
+INFO:DELFNO:Epoch  300/500: loss=0.004822
+12:28:16 | INFO | Epoch  400/500: loss=0.001797
+INFO:DELFNO:Epoch  400/500: loss=0.001797
+12:30:11 | INFO | Epoch  500/500: loss=0.000979
+INFO:DELFNO:Epoch  500/500: loss=0.000979
+    test propre 1.012 % | test bruité 1.012 % | β  | s  | morte : aucune  (sauvegardé)
+
+>>> σ = 0.0 | 128 points | Entiers figés (1 ; 2) | graine 108
+12:32:32 | INFO | Epoch  100/500: loss=0.026119, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  100/500: loss=0.026119, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+12:34:59 | INFO | Epoch  200/500: loss=0.010890, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  200/500: loss=0.010890, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+12:37:25 | INFO | Epoch  300/500: loss=0.005882, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  300/500: loss=0.005882, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+12:39:49 | INFO | Epoch  400/500: loss=0.002079, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  400/500: loss=0.002079, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+12:42:14 | INFO | Epoch  500/500: loss=0.001005, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  500/500: loss=0.001005, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+    test propre 0.908 % | test bruité 0.908 % | β 1.000;2.000 | s 0.000;0.000 | morte : D1;D2  (sauvegardé)
+
+>>> σ = 0.0 | 128 points | β appris | graine 108
+12:45:11 | INFO | Epoch  100/500: loss=0.020940, β=[1.5852, 2.1181], scale=[0.2346, 0.2232]
+INFO:DELFNO:Epoch  100/500: loss=0.020940, β=[1.5852, 2.1181], scale=[0.2346, 0.2232]
+12:48:03 | INFO | Epoch  200/500: loss=0.010743, β=[1.8256, 2.3115], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  200/500: loss=0.010743, β=[1.8256, 2.3115], scale=[0.0000, 0.0000]
+12:50:57 | INFO | Epoch  300/500: loss=0.005328, β=[1.8256, 2.3115], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  300/500: loss=0.005328, β=[1.8256, 2.3115], scale=[0.0000, 0.0000]
+12:53:50 | INFO | Epoch  400/500: loss=0.001907, β=[1.8256, 2.3115], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  400/500: loss=0.001907, β=[1.8256, 2.3115], scale=[0.0000, 0.0000]
+12:56:41 | INFO | Epoch  500/500: loss=0.001003, β=[1.8256, 2.3115], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  500/500: loss=0.001003, β=[1.8256, 2.3115], scale=[0.0000, 0.0000]
+    test propre 0.922 % | test bruité 0.922 % | β 1.826;2.312 | s 0.000;0.000 | morte : D1;D2  (sauvegardé)
+
+>>> σ = 0.0 | 128 points | FNO seul | graine 888
+12:58:34 | INFO | Epoch  100/500: loss=0.026318
+INFO:DELFNO:Epoch  100/500: loss=0.026318
+13:00:29 | INFO | Epoch  200/500: loss=0.011803
+INFO:DELFNO:Epoch  200/500: loss=0.011803
+13:02:25 | INFO | Epoch  300/500: loss=0.006219
+INFO:DELFNO:Epoch  300/500: loss=0.006219
+13:04:20 | INFO | Epoch  400/500: loss=0.002040
+INFO:DELFNO:Epoch  400/500: loss=0.002040
+13:06:14 | INFO | Epoch  500/500: loss=0.001009
+INFO:DELFNO:Epoch  500/500: loss=0.001009
+    test propre 1.038 % | test bruité 1.038 % | β  | s  | morte : aucune  (sauvegardé)
+
+>>> σ = 0.0 | 128 points | Entiers figés (1 ; 2) | graine 888
+13:08:35 | INFO | Epoch  100/500: loss=0.024555, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  100/500: loss=0.024555, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+13:10:53 | INFO | Epoch  200/500: loss=0.014281, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  200/500: loss=0.014281, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+13:13:12 | INFO | Epoch  300/500: loss=0.005590, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  300/500: loss=0.005590, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+13:15:32 | INFO | Epoch  400/500: loss=0.002134, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  400/500: loss=0.002134, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+13:17:52 | INFO | Epoch  500/500: loss=0.001021, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  500/500: loss=0.001021, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+    test propre 0.965 % | test bruité 0.965 % | β 1.000;2.000 | s 0.000;0.000 | morte : D1;D2  (sauvegardé)
+
+>>> σ = 0.0 | 128 points | β appris | graine 888
+13:20:43 | INFO | Epoch  100/500: loss=0.022576, β=[1.7149, 2.2329], scale=[0.4613, 0.0000]
+INFO:DELFNO:Epoch  100/500: loss=0.022576, β=[1.7149, 2.2329], scale=[0.4613, 0.0000]
+13:23:34 | INFO | Epoch  200/500: loss=0.012620, β=[1.7707, 2.2329], scale=[0.1098, 0.0000]
+INFO:DELFNO:Epoch  200/500: loss=0.012620, β=[1.7707, 2.2329], scale=[0.1098, 0.0000]
+13:26:26 | INFO | Epoch  300/500: loss=0.006525, β=[1.7629, 2.2329], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  300/500: loss=0.006525, β=[1.7629, 2.2329], scale=[0.0000, 0.0000]
+13:29:18 | INFO | Epoch  400/500: loss=0.002275, β=[1.7629, 2.2329], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  400/500: loss=0.002275, β=[1.7629, 2.2329], scale=[0.0000, 0.0000]
+13:32:10 | INFO | Epoch  500/500: loss=0.001017, β=[1.7629, 2.2329], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  500/500: loss=0.001017, β=[1.7629, 2.2329], scale=[0.0000, 0.0000]
+    test propre 0.979 % | test bruité 0.979 % | β 1.763;2.233 | s 0.000;0.000 | morte : D1;D2  (sauvegardé)
+
+>>> σ = 0.01 | 128 points | FNO seul | graine 42
+13:34:03 | INFO | Epoch  100/500: loss=0.029247
+INFO:DELFNO:Epoch  100/500: loss=0.029247
+13:35:57 | INFO | Epoch  200/500: loss=0.012129
+INFO:DELFNO:Epoch  200/500: loss=0.012129
+13:37:50 | INFO | Epoch  300/500: loss=0.005417
+INFO:DELFNO:Epoch  300/500: loss=0.005417
+13:39:45 | INFO | Epoch  400/500: loss=0.002073
+INFO:DELFNO:Epoch  400/500: loss=0.002073
+13:41:38 | INFO | Epoch  500/500: loss=0.001064
+INFO:DELFNO:Epoch  500/500: loss=0.001064
+    test propre 1.232 % | test bruité 1.348 % | β  | s  | morte : aucune  (sauvegardé)
+
+>>> σ = 0.01 | 128 points | Entiers figés (1 ; 2) | graine 42
+13:43:57 | INFO | Epoch  100/500: loss=0.026166, β=[1.0000, 2.0000], scale=[0.0000, 0.4748]
+INFO:DELFNO:Epoch  100/500: loss=0.026166, β=[1.0000, 2.0000], scale=[0.0000, 0.4748]
+13:46:16 | INFO | Epoch  200/500: loss=0.013218, β=[1.0000, 2.0000], scale=[0.0000, 0.2565]
+INFO:DELFNO:Epoch  200/500: loss=0.013218, β=[1.0000, 2.0000], scale=[0.0000, 0.2565]
+13:48:38 | INFO | Epoch  300/500: loss=0.006089, β=[1.0000, 2.0000], scale=[0.0000, 0.2865]
+INFO:DELFNO:Epoch  300/500: loss=0.006089, β=[1.0000, 2.0000], scale=[0.0000, 0.2865]
+13:50:59 | INFO | Epoch  400/500: loss=0.002092, β=[1.0000, 2.0000], scale=[0.0000, 0.2786]
+INFO:DELFNO:Epoch  400/500: loss=0.002092, β=[1.0000, 2.0000], scale=[0.0000, 0.2786]
+13:53:19 | INFO | Epoch  500/500: loss=0.001215, β=[1.0000, 2.0000], scale=[0.0000, 0.2874]
+INFO:DELFNO:Epoch  500/500: loss=0.001215, β=[1.0000, 2.0000], scale=[0.0000, 0.2874]
+    test propre 1.143 % | test bruité 1.230 % | β 1.000;2.000 | s 0.000;0.287 | morte : D1  (sauvegardé)
+
+>>> σ = 0.01 | 128 points | β appris | graine 42
+13:56:09 | INFO | Epoch  100/500: loss=0.026346, β=[1.8808, 1.9410], scale=[0.1029, 0.5525]
+INFO:DELFNO:Epoch  100/500: loss=0.026346, β=[1.8808, 1.9410], scale=[0.1029, 0.5525]
+13:59:01 | INFO | Epoch  200/500: loss=0.014110, β=[2.0225, 1.8397], scale=[0.0000, 0.2676]
+INFO:DELFNO:Epoch  200/500: loss=0.014110, β=[2.0225, 1.8397], scale=[0.0000, 0.2676]
+14:01:53 | INFO | Epoch  300/500: loss=0.006935, β=[2.0225, 2.0132], scale=[0.0000, 0.3007]
+INFO:DELFNO:Epoch  300/500: loss=0.006935, β=[2.0225, 2.0132], scale=[0.0000, 0.3007]
+14:04:43 | INFO | Epoch  400/500: loss=0.002091, β=[2.0225, 1.9283], scale=[0.0000, 0.2751]
+INFO:DELFNO:Epoch  400/500: loss=0.002091, β=[2.0225, 1.9283], scale=[0.0000, 0.2751]
+14:07:35 | INFO | Epoch  500/500: loss=0.001210, β=[2.0225, 1.8907], scale=[0.0000, 0.2738]
+INFO:DELFNO:Epoch  500/500: loss=0.001210, β=[2.0225, 1.8907], scale=[0.0000, 0.2738]
+    test propre 1.150 % | test bruité 1.238 % | β 2.022;1.891 | s 0.000;0.274 | morte : D1  (sauvegardé)
+
+>>> σ = 0.01 | 128 points | FNO seul | graine 108
+14:09:29 | INFO | Epoch  100/500: loss=0.024588
+INFO:DELFNO:Epoch  100/500: loss=0.024588
+14:11:25 | INFO | Epoch  200/500: loss=0.013816
+INFO:DELFNO:Epoch  200/500: loss=0.013816
+14:13:20 | INFO | Epoch  300/500: loss=0.006218
+INFO:DELFNO:Epoch  300/500: loss=0.006218
+14:15:15 | INFO | Epoch  400/500: loss=0.001972
+INFO:DELFNO:Epoch  400/500: loss=0.001972
+14:17:09 | INFO | Epoch  500/500: loss=0.000984
+INFO:DELFNO:Epoch  500/500: loss=0.000984
+    test propre 1.325 % | test bruité 1.392 % | β  | s  | morte : aucune  (sauvegardé)
+
+>>> σ = 0.01 | 128 points | Entiers figés (1 ; 2) | graine 108
+14:19:29 | INFO | Epoch  100/500: loss=0.024195, β=[1.0000, 2.0000], scale=[0.0000, 0.3855]
+INFO:DELFNO:Epoch  100/500: loss=0.024195, β=[1.0000, 2.0000], scale=[0.0000, 0.3855]
+14:21:48 | INFO | Epoch  200/500: loss=0.013721, β=[1.0000, 2.0000], scale=[0.0000, 0.3418]
+INFO:DELFNO:Epoch  200/500: loss=0.013721, β=[1.0000, 2.0000], scale=[0.0000, 0.3418]
+14:24:07 | INFO | Epoch  300/500: loss=0.005686, β=[1.0000, 2.0000], scale=[0.0000, 0.3314]
+INFO:DELFNO:Epoch  300/500: loss=0.005686, β=[1.0000, 2.0000], scale=[0.0000, 0.3314]
+14:26:24 | INFO | Epoch  400/500: loss=0.002504, β=[1.0000, 2.0000], scale=[0.0000, 0.3219]
+INFO:DELFNO:Epoch  400/500: loss=0.002504, β=[1.0000, 2.0000], scale=[0.0000, 0.3219]
+14:28:43 | INFO | Epoch  500/500: loss=0.001241, β=[1.0000, 2.0000], scale=[0.0000, 0.3246]
+INFO:DELFNO:Epoch  500/500: loss=0.001241, β=[1.0000, 2.0000], scale=[0.0000, 0.3246]
+    test propre 1.205 % | test bruité 1.290 % | β 1.000;2.000 | s 0.000;0.325 | morte : D1  (sauvegardé)
+
+>>> σ = 0.01 | 128 points | β appris | graine 108
+14:31:35 | INFO | Epoch  100/500: loss=0.024493, β=[1.5720, 2.3763], scale=[0.1360, 0.2966]
+INFO:DELFNO:Epoch  100/500: loss=0.024493, β=[1.5720, 2.3763], scale=[0.1360, 0.2966]
+14:34:28 | INFO | Epoch  200/500: loss=0.016968, β=[1.7600, 2.0193], scale=[0.0000, 0.2703]
+INFO:DELFNO:Epoch  200/500: loss=0.016968, β=[1.7600, 2.0193], scale=[0.0000, 0.2703]
+14:37:20 | INFO | Epoch  300/500: loss=0.006424, β=[1.7600, 1.9996], scale=[0.0000, 0.2967]
+INFO:DELFNO:Epoch  300/500: loss=0.006424, β=[1.7600, 1.9996], scale=[0.0000, 0.2967]
+14:40:11 | INFO | Epoch  400/500: loss=0.002178, β=[1.7600, 1.9221], scale=[0.0000, 0.2891]
+INFO:DELFNO:Epoch  400/500: loss=0.002178, β=[1.7600, 1.9221], scale=[0.0000, 0.2891]
+14:43:04 | INFO | Epoch  500/500: loss=0.001218, β=[1.7600, 1.8851], scale=[0.0000, 0.3041]
+INFO:DELFNO:Epoch  500/500: loss=0.001218, β=[1.7600, 1.8851], scale=[0.0000, 0.3041]
+    test propre 1.224 % | test bruité 1.303 % | β 1.760;1.885 | s 0.000;0.304 | morte : D1  (sauvegardé)
+
+>>> σ = 0.01 | 128 points | FNO seul | graine 888
+14:44:59 | INFO | Epoch  100/500: loss=0.020873
+INFO:DELFNO:Epoch  100/500: loss=0.020873
+14:46:54 | INFO | Epoch  200/500: loss=0.012041
+INFO:DELFNO:Epoch  200/500: loss=0.012041
+14:48:49 | INFO | Epoch  300/500: loss=0.005439
+INFO:DELFNO:Epoch  300/500: loss=0.005439
+14:50:44 | INFO | Epoch  400/500: loss=0.001994
+INFO:DELFNO:Epoch  400/500: loss=0.001994
+14:52:43 | INFO | Epoch  500/500: loss=0.000997
+INFO:DELFNO:Epoch  500/500: loss=0.000997
+    test propre 1.215 % | test bruité 1.290 % | β  | s  | morte : aucune  (sauvegardé)
+
+>>> σ = 0.01 | 128 points | Entiers figés (1 ; 2) | graine 888
+14:55:06 | INFO | Epoch  100/500: loss=0.024266, β=[1.0000, 2.0000], scale=[0.0952, 0.0000]
+INFO:DELFNO:Epoch  100/500: loss=0.024266, β=[1.0000, 2.0000], scale=[0.0952, 0.0000]
+14:57:32 | INFO | Epoch  200/500: loss=0.013429, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  200/500: loss=0.013429, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+14:59:54 | INFO | Epoch  300/500: loss=0.005976, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  300/500: loss=0.005976, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+15:02:18 | INFO | Epoch  400/500: loss=0.002370, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  400/500: loss=0.002370, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+15:04:41 | INFO | Epoch  500/500: loss=0.001106, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+INFO:DELFNO:Epoch  500/500: loss=0.001106, β=[1.0000, 2.0000], scale=[0.0000, 0.0000]
+    test propre 1.181 % | test bruité 1.267 % | β 1.000;2.000 | s 0.000;0.000 | morte : D1;D2  (sauvegardé)
+
+>>> σ = 0.01 | 128 points | β appris | graine 888
+15:07:35 | INFO | Epoch  100/500: loss=0.022469, β=[1.6734, 2.1727], scale=[0.4875, 0.0000]
+INFO:DELFNO:Epoch  100/500: loss=0.022469, β=[1.6734, 2.1727], scale=[0.4875, 0.0000]
+15:10:32 | INFO | Epoch  200/500: loss=0.012140, β=[2.0297, 2.1727], scale=[0.2727, 0.0000]
+INFO:DELFNO:Epoch  200/500: loss=0.012140, β=[2.0297, 2.1727], scale=[0.2727, 0.0000]
+15:13:29 | INFO | Epoch  300/500: loss=0.005090, β=[2.0703, 2.1727], scale=[0.2045, 0.0000]
+INFO:DELFNO:Epoch  300/500: loss=0.005090, β=[2.0703, 2.1727], scale=[0.2045, 0.0000]
+15:16:21 | INFO | Epoch  400/500: loss=0.002278, β=[1.9768, 2.1727], scale=[0.2267, 0.0000]
+INFO:DELFNO:Epoch  400/500: loss=0.002278, β=[1.9768, 2.1727], scale=[0.2267, 0.0000]
+15:19:14 | INFO | Epoch  500/500: loss=0.001105, β=[1.9794, 2.1727], scale=[0.2526, 0.0000]
+INFO:DELFNO:Epoch  500/500: loss=0.001105, β=[1.9794, 2.1727], scale=[0.2526, 0.0000]
+    test propre 1.158 % | test bruité 1.245 % | β 1.979;2.173 | s 0.253;0.000 | morte : D2  (sauvegardé)
+
+>>> σ = 0.02 | 128 points | FNO seul | graine 42
+15:21:08 | INFO | Epoch  100/500: loss=0.031324
+INFO:DELFNO:Epoch  100/500: loss=0.031324
+15:23:03 | INFO | Epoch  200/500: loss=0.014464
+INFO:DELFNO:Epoch  200/500: loss=0.014464
+15:24:57 | INFO | Epoch  300/500: loss=0.006469
+INFO:DELFNO:Epoch  300/500: loss=0.006469
+15:26:52 | INFO | Epoch  400/500: loss=0.002073
+INFO:DELFNO:Epoch  400/500: loss=0.002073
+15:28:48 | INFO | Epoch  500/500: loss=0.001090
+INFO:DELFNO:Epoch  500/500: loss=0.001090
+    test propre 1.566 % | test bruité 1.824 % | β  | s  | morte : aucune  (sauvegardé)
+
+>>> σ = 0.02 | 128 points | Entiers figés (1 ; 2) | graine 42
+15:31:07 | INFO | Epoch  100/500: loss=0.025894, β=[1.0000, 2.0000], scale=[0.0000, 0.8041]
+INFO:DELFNO:Epoch  100/500: loss=0.025894, β=[1.0000, 2.0000], scale=[0.0000, 0.8041]
+15:33:29 | INFO | Epoch  200/500: loss=0.013801, β=[1.0000, 2.0000], scale=[0.0000, 0.6732]
+INFO:DELFNO:Epoch  200/500: loss=0.013801, β=[1.0000, 2.0000], scale=[0.0000, 0.6732]
+15:35:52 | INFO | Epoch  300/500: loss=0.006306, β=[1.0000, 2.0000], scale=[0.0000, 0.6720]
+INFO:DELFNO:Epoch  300/500: loss=0.006306, β=[1.0000, 2.0000], scale=[0.0000, 0.6720]
+15:38:11 | INFO | Epoch  400/500: loss=0.002242, β=[1.0000, 2.0000], scale=[0.0000, 0.6306]
+INFO:DELFNO:Epoch  400/500: loss=0.002242, β=[1.0000, 2.0000], scale=[0.0000, 0.6306]
+15:40:29 | INFO | Epoch  500/500: loss=0.001277, β=[1.0000, 2.0000], scale=[0.0000, 0.6298]
+INFO:DELFNO:Epoch  500/500: loss=0.001277, β=[1.0000, 2.0000], scale=[0.0000, 0.6298]
+    test propre 1.498 % | test bruité 1.734 % | β 1.000;2.000 | s 0.000;0.630 | morte : D1  (sauvegardé)
+
+>>> σ = 0.02 | 128 points | β appris | graine 42
+15:43:19 | INFO | Epoch  100/500: loss=0.023472, β=[1.7973, 1.9482], scale=[0.2202, 0.8653]
+INFO:DELFNO:Epoch  100/500: loss=0.023472, β=[1.7973, 1.9482], scale=[0.2202, 0.8653]
+15:46:10 | INFO | Epoch  200/500: loss=0.011748, β=[1.7982, 1.9457], scale=[0.0000, 0.6902]
+INFO:DELFNO:Epoch  200/500: loss=0.011748, β=[1.7982, 1.9457], scale=[0.0000, 0.6902]
+15:49:00 | INFO | Epoch  300/500: loss=0.006788, β=[1.7982, 1.8903], scale=[0.0000, 0.5818]
+INFO:DELFNO:Epoch  300/500: loss=0.006788, β=[1.7982, 1.8903], scale=[0.0000, 0.5818]
+15:51:50 | INFO | Epoch  400/500: loss=0.002388, β=[1.7982, 1.9011], scale=[0.0000, 0.6062]
+INFO:DELFNO:Epoch  400/500: loss=0.002388, β=[1.7982, 1.9011], scale=[0.0000, 0.6062]
+15:54:42 | INFO | Epoch  500/500: loss=0.001293, β=[1.7982, 1.8920], scale=[0.0000, 0.6128]
+INFO:DELFNO:Epoch  500/500: loss=0.001293, β=[1.7982, 1.8920], scale=[0.0000, 0.6128]
+    test propre 1.490 % | test bruité 1.745 % | β 1.798;1.892 | s 0.000;0.613 | morte : D1  (sauvegardé)
+
+>>> σ = 0.02 | 128 points | FNO seul | graine 108
+15:56:36 | INFO | Epoch  100/500: loss=0.026735
+INFO:DELFNO:Epoch  100/500: loss=0.026735
+15:58:31 | INFO | Epoch  200/500: loss=0.013170
+INFO:DELFNO:Epoch  200/500: loss=0.013170
+16:00:24 | INFO | Epoch  300/500: loss=0.006004
+INFO:DELFNO:Epoch  300/500: loss=0.006004
+16:02:18 | INFO | Epoch  400/500: loss=0.001982
+INFO:DELFNO:Epoch  400/500: loss=0.001982
+16:04:11 | INFO | Epoch  500/500: loss=0.001021
+INFO:DELFNO:Epoch  500/500: loss=0.001021
+    test propre 1.671 % | test bruité 1.884 % | β  | s  | morte : aucune  (sauvegardé)
+
+>>> σ = 0.02 | 128 points | Entiers figés (1 ; 2) | graine 108
+16:06:30 | INFO | Epoch  100/500: loss=0.023451, β=[1.0000, 2.0000], scale=[0.0000, 0.7840]
+INFO:DELFNO:Epoch  100/500: loss=0.023451, β=[1.0000, 2.0000], scale=[0.0000, 0.7840]
+16:08:47 | INFO | Epoch  200/500: loss=0.013075, β=[1.0000, 2.0000], scale=[0.0000, 0.7469]
+INFO:DELFNO:Epoch  200/500: loss=0.013075, β=[1.0000, 2.0000], scale=[0.0000, 0.7469]
+16:11:05 | INFO | Epoch  300/500: loss=0.006891, β=[1.0000, 2.0000], scale=[0.0000, 0.6663]
+INFO:DELFNO:Epoch  300/500: loss=0.006891, β=[1.0000, 2.0000], scale=[0.0000, 0.6663]
+16:13:25 | INFO | Epoch  400/500: loss=0.002266, β=[1.0000, 2.0000], scale=[0.0000, 0.6028]
+INFO:DELFNO:Epoch  400/500: loss=0.002266, β=[1.0000, 2.0000], scale=[0.0000, 0.6028]
+16:15:46 | INFO | Epoch  500/500: loss=0.001291, β=[1.0000, 2.0000], scale=[0.0000, 0.6078]
+INFO:DELFNO:Epoch  500/500: loss=0.001291, β=[1.0000, 2.0000], scale=[0.0000, 0.6078]
+    test propre 1.559 % | test bruité 1.798 % | β 1.000;2.000 | s 0.000;0.608 | morte : D1  (sauvegardé)
+
+>>> σ = 0.02 | 128 points | β appris | graine 108
+16:18:38 | INFO | Epoch  100/500: loss=0.027918, β=[1.6578, 1.8785], scale=[0.1272, 0.8290]
+INFO:DELFNO:Epoch  100/500: loss=0.027918, β=[1.6578, 1.8785], scale=[0.1272, 0.8290]
+16:21:33 | INFO | Epoch  200/500: loss=0.016016, β=[1.5804, 1.8355], scale=[0.0000, 0.6647]
+INFO:DELFNO:Epoch  200/500: loss=0.016016, β=[1.5804, 1.8355], scale=[0.0000, 0.6647]
+16:24:26 | INFO | Epoch  300/500: loss=0.006716, β=[1.5804, 1.9038], scale=[0.0000, 0.5271]
+INFO:DELFNO:Epoch  300/500: loss=0.006716, β=[1.5804, 1.9038], scale=[0.0000, 0.5271]
+16:27:16 | INFO | Epoch  400/500: loss=0.002236, β=[1.5804, 1.8794], scale=[0.0000, 0.5908]
+INFO:DELFNO:Epoch  400/500: loss=0.002236, β=[1.5804, 1.8794], scale=[0.0000, 0.5908]
+16:30:07 | INFO | Epoch  500/500: loss=0.001301, β=[1.5804, 1.8646], scale=[0.0000, 0.6063]
+INFO:DELFNO:Epoch  500/500: loss=0.001301, β=[1.5804, 1.8646], scale=[0.0000, 0.6063]
+    test propre 1.594 % | test bruité 1.830 % | β 1.580;1.865 | s 0.000;0.606 | morte : D1  (sauvegardé)
+
+>>> σ = 0.02 | 128 points | FNO seul | graine 888
+16:32:01 | INFO | Epoch  100/500: loss=0.026661
+INFO:DELFNO:Epoch  100/500: loss=0.026661
+16:33:55 | INFO | Epoch  200/500: loss=0.012816
+INFO:DELFNO:Epoch  200/500: loss=0.012816
+16:35:50 | INFO | Epoch  300/500: loss=0.005657
+INFO:DELFNO:Epoch  300/500: loss=0.005657
+16:37:44 | INFO | Epoch  400/500: loss=0.002284
+INFO:DELFNO:Epoch  400/500: loss=0.002284
+16:39:37 | INFO | Epoch  500/500: loss=0.001038
+INFO:DELFNO:Epoch  500/500: loss=0.001038
+    test propre 1.527 % | test bruité 1.776 % | β  | s  | morte : aucune  (sauvegardé)
+
+>>> σ = 0.02 | 128 points | Entiers figés (1 ; 2) | graine 888
+16:41:56 | INFO | Epoch  100/500: loss=0.025612, β=[1.0000, 2.0000], scale=[0.1605, 0.6223]
+INFO:DELFNO:Epoch  100/500: loss=0.025612, β=[1.0000, 2.0000], scale=[0.1605, 0.6223]
+16:44:13 | INFO | Epoch  200/500: loss=0.015637, β=[1.0000, 2.0000], scale=[0.0000, 0.4323]
+INFO:DELFNO:Epoch  200/500: loss=0.015637, β=[1.0000, 2.0000], scale=[0.0000, 0.4323]
+16:46:30 | INFO | Epoch  300/500: loss=0.007138, β=[1.0000, 2.0000], scale=[0.0000, 0.4372]
+INFO:DELFNO:Epoch  300/500: loss=0.007138, β=[1.0000, 2.0000], scale=[0.0000, 0.4372]
+16:48:49 | INFO | Epoch  400/500: loss=0.002209, β=[1.0000, 2.0000], scale=[0.0000, 0.4955]
+INFO:DELFNO:Epoch  400/500: loss=0.002209, β=[1.0000, 2.0000], scale=[0.0000, 0.4955]
+16:51:09 | INFO | Epoch  500/500: loss=0.001125, β=[1.0000, 2.0000], scale=[0.0000, 0.4986]
+INFO:DELFNO:Epoch  500/500: loss=0.001125, β=[1.0000, 2.0000], scale=[0.0000, 0.4986]
+    test propre 1.524 % | test bruité 1.787 % | β 1.000;2.000 | s 0.000;0.499 | morte : D1  (sauvegardé)
+
+>>> σ = 0.02 | 128 points | β appris | graine 888
+16:54:02 | INFO | Epoch  100/500: loss=0.026266, β=[1.7200, 1.9204], scale=[0.5514, 0.5981]
+INFO:DELFNO:Epoch  100/500: loss=0.026266, β=[1.7200, 1.9204], scale=[0.5514, 0.5981]
+16:56:54 | INFO | Epoch  200/500: loss=0.013714, β=[1.9156, 1.9032], scale=[0.1655, 0.3821]
+INFO:DELFNO:Epoch  200/500: loss=0.013714, β=[1.9156, 1.9032], scale=[0.1655, 0.3821]
+16:59:46 | INFO | Epoch  300/500: loss=0.006205, β=[1.9374, 2.0811], scale=[0.1004, 0.4492]
+INFO:DELFNO:Epoch  300/500: loss=0.006205, β=[1.9374, 2.0811], scale=[0.1004, 0.4492]
+17:02:39 | INFO | Epoch  400/500: loss=0.002033, β=[1.9499, 1.9574], scale=[0.0000, 0.4506]
+INFO:DELFNO:Epoch  400/500: loss=0.002033, β=[1.9499, 1.9574], scale=[0.0000, 0.4506]
+17:05:31 | INFO | Epoch  500/500: loss=0.001118, β=[1.9499, 1.9336], scale=[0.0000, 0.4692]
+INFO:DELFNO:Epoch  500/500: loss=0.001118, β=[1.9499, 1.9336], scale=[0.0000, 0.4692]
+    test propre 1.493 % | test bruité 1.767 % | β 1.950;1.934 | s 0.000;0.469 | morte : D1  (sauvegardé)
+
+============================================================================================
+σ = 0.0 | 128 points
+============================================================================================
+  FNO seul               propre 1.016 % (± 0.020) | bruité 1.016 % (± 0.020) | 3 graines | runs avec dérivée morte : 0.0
+  Entiers figés (1 ; 2)  propre 0.949 % (± 0.036) | bruité 0.949 % (± 0.036) | 3 graines | runs avec dérivée morte : 3.0  gain +6.6 % / +6.6 %
+  β appris               propre 0.957 % (± 0.031) | bruité 0.957 % (± 0.031) | 3 graines | runs avec dérivée morte : 3.0  gain +5.8 % / +5.8 %
+
+============================================================================================
+σ = 0.01 | 128 points
+============================================================================================
+  FNO seul               propre 1.257 % (± 0.060) | bruité 1.343 % (± 0.051) | 3 graines | runs avec dérivée morte : 0.0
+  Entiers figés (1 ; 2)  propre 1.176 % (± 0.031) | bruité 1.262 % (± 0.030) | 3 graines | runs avec dérivée morte : 3.0  gain +6.4 % / +6.0 %
+  β appris               propre 1.177 % (± 0.041) | bruité 1.262 % (± 0.036) | 3 graines | runs avec dérivée morte : 3.0  gain +6.4 % / +6.0 %
+
+============================================================================================
+σ = 0.02 | 128 points
+============================================================================================
+  FNO seul               propre 1.588 % (± 0.074) | bruité 1.828 % (± 0.054) | 3 graines | runs avec dérivée morte : 0.0
+  Entiers figés (1 ; 2)  propre 1.527 % (± 0.031) | bruité 1.773 % (± 0.034) | 3 graines | runs avec dérivée morte : 3.0  gain +3.8 % / +3.0 %
+  β appris               propre 1.526 % (± 0.059) | bruité 1.781 % (± 0.044) | 3 graines | runs avec dérivée morte : 3.0  gain +3.9 % / +2.6 %

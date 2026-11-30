@@ -1,0 +1,9 @@
+# Données : trop lourdes, gardées dans le Drive (MLDM_donnees) et regénérables avec src/
+data/
+*.npz
+*.mat
+*.pt
+docs/
+external/
+.ipynb_checkpoints/
+__pycache__/
