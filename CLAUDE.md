@@ -76,7 +76,8 @@ Tâche 2 — notre benchmark Burgers presque en choc (ν = 0,001, Re ≈ 600, No
 Grille toolkit (données du toolkit du prof, ν = 0,01 sur [0, 2π), Re ≈ 630 ; code du Notebook 2 tel quel,
 graines 42/108/888, 1000/200) — gain contre FNO, test propre / bruité :
 - σ = 0 : +6,6 / +5,8 % (entiers / β appris) ; σ = 0,01 : +6,4 % ; σ = 0,02 : ≈ +4 % ; σ = 0,05 : ≈ 0 (test bruité −1 à −2 %) ;
-  σ = 0,10 : +1 à +2 % propre, −2 % bruité ; σ = 0,05 à 64 et 256 points : légèrement pire que FNO (−3 % à 256).
+  σ = 0,10 : +1 à +2 % propre, −2 % bruité ; σ = 0,05 à 64, 256 et 1024 points : légèrement pire que FNO
+  (−3 % à 256 et à 1024 points : FNO 0,929 / entiers 0,959 / β appris 0,946 % à 1024) → la résolution n'explique pas l'écart.
 - Entiers = β appris dans toutes les cases. Dérivées mortes : sans bruit les 2 meurent ; avec bruit D1 meurt, D2
   survit (s ≈ 0,3 → 1,6 quand σ augmente), β2 lisible ≈ 1,8-1,9.
 Sorties publiées des auteurs (3 graines, test propre, 1024 points) : Notebook 3 (ν = 0,001) +2,4 % sans bruit,
@@ -90,8 +91,7 @@ On ne retrouve pas le +16,3 % de l'article ni le +7,7 % de leur Notebook 3 (en c
 1. Analyser `Peu_de_donnees_R1000_tel_quel_vs_corrige.ipynb` (leurs données ν = 0,001, 5 modèles : FNO, entiers,
    β appris, + les 2 « corrigés » = s sans relu). Partie 3 (1000 ex., σ = 0,05) lancée le 30/11 ; parties 1 (1800)
    et 2 (125, 500) à lancer.
-2. Lancer `Grille_toolkit_PARTIE_D_1024pts.ipynb` (σ = 0,05 à 1024 points ; données burgers_toolkit_nu0.01_N1024.npz
-   à mettre dans MLDM_donnees).
+2. Partie D (1024 points) : faite le 01/12, aucun gain (−2 à −3 %).
 3. Test dérivées mortes : DEL-FNO avec s = 0 fixé dès le départ (le gain sans bruit vient-il de l'initialisation ?).
 4. Tâche 3 : Burgers / chaleur fractionnaire avec le toolkit, même grille. Puis tâche 1 (u(t) → u(t+δt) + rollout).
 5. Demander à Bilal ses erreurs par graine (+15,2 % contre nos +10,2 %).

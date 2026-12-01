@@ -88,3 +88,6 @@ date,etape,dataset,modele,epochs,bruit,graine,params_k,erreur_test_pct,betas
 2026-11-27,Grille_toolkit_modele_auteurs_128pts_moyenne_3_graines(test_propre; bruite entre parentheses),burgers_toolkit_nu0.01,FNO,500,0.1,moy(42;108;888),,3.474(bruite 5.638),
 2026-11-27,Grille_toolkit_modele_auteurs_128pts_moyenne_3_graines(test_propre; bruite entre parentheses),burgers_toolkit_nu0.01,DEL-FNO(entiers_figes,code_auteurs),500,0.1,moy(42;108;888),,3.427(bruite 5.77),
 2026-11-27,Grille_toolkit_modele_auteurs_128pts_moyenne_3_graines(test_propre; bruite entre parentheses),burgers_toolkit_nu0.01,DEL-FNO(beta_appris,code_auteurs),500,0.1,moy(42;108;888),,3.403(bruite 5.757),
+2026-12-01,Grille_toolkit_modele_auteurs_1024pts_moyenne_3_graines(test_propre; bruite entre parentheses),burgers_toolkit_nu0.01,FNO,500,0.05,moy(42;108;888),,0.929(bruite 1.23),
+2026-12-01,Grille_toolkit_modele_auteurs_1024pts_moyenne_3_graines(test_propre; bruite entre parentheses),burgers_toolkit_nu0.01,DEL-FNO(entiers_figes,code_auteurs),500,0.05,moy(42;108;888),,0.959(bruite 1.269),
+2026-12-01,Grille_toolkit_modele_auteurs_1024pts_moyenne_3_graines(test_propre; bruite entre parentheses),burgers_toolkit_nu0.01,DEL-FNO(beta_appris,code_auteurs),500,0.05,moy(42;108;888),,0.946(bruite 1.263),
