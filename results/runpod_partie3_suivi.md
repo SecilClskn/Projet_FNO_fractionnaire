@@ -40,3 +40,15 @@ le FNO seul est le meilleur. Aucune dérivée morte à n = 125. Repère publié 
 
 ## Partie 3, graine 108 (en cours) : FNO 4,98 / entiers 5,19 / β appris 5,15 % (test propre) — le FNO seul est le meilleur.
 ## Partie 1, n = 1800 : FNO seul g42 = 2,57 % (repère publié 0,541 %).
+
+| Heure (Paris) | Avancement | Remarque |
+|---|---|---|
+| 02/12 17:34 | P3 : 10 / 15 ; P2 : 18 / 30 ; P1 : 2 / 15 | graine 108 de la P3 terminée ; P3 et P2 ≈ 20 h ; P1 ≈ nuit |
+
+## Partie 3, graine 108 (test propre / bruité, %)
+FNO 4,980 / 5,198 ; entiers 5,192 / 5,407 (D1 morte) ; β appris 5,151 / 5,368 (D1 morte) ;
+entiers corrigé 5,148 / 5,353 ; β appris corrigé 5,144 / 5,364. → le FNO seul est le meilleur sur cette graine.
+
+## Partie 2, n = 500, graine 42 (en cours) : FNO 8,796 / entiers 8,805 (D1 morte) / β appris 8,712 % (**D1 et D2 mortes** :
+s = 0 ; 0, donc le modèle n'utilise plus aucune dérivée — ses 1 % d'avance ne viennent donc pas des dérivées).
+## Partie 1, n = 1800, graine 42 : FNO 2,575 / entiers 2,586 % (D1 morte).

@@ -1,2 +1,3 @@
 date,n_train,bruit,modele,graine,erreur_test_pct,erreur_test_bruite_pct,erreur_train_pct,betas,echelles_s,derivee_morte,temps_s
 2026-12-02,1800,0.0,FNO seul,42,2.5746,2.5746,0.1784,,,,2297
+2026-12-02,1800,0.0,Entiers figés (1 ; 2),42,2.5858,2.5858,0.1769,1.000;2.000,0.000;0.100,D1,2729
