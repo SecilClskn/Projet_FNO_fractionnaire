@@ -52,3 +52,7 @@ entiers corrigé 5,148 / 5,353 ; β appris corrigé 5,144 / 5,364. → le FNO se
 ## Partie 2, n = 500, graine 42 (en cours) : FNO 8,796 / entiers 8,805 (D1 morte) / β appris 8,712 % (**D1 et D2 mortes** :
 s = 0 ; 0, donc le modèle n'utilise plus aucune dérivée — ses 1 % d'avance ne viennent donc pas des dérivées).
 ## Partie 1, n = 1800, graine 42 : FNO 2,575 / entiers 2,586 % (D1 morte).
+
+| 02/12 18:06 | P3 : 11 / 15 ; P2 : 21 / 30 ; P1 : 2 / 15 | P3 FNO g888 = 5,925 / 6,025 % ; P2 n = 500 : graine 42 finie, FNO g108 = 9,310 % ; P1 « β appris » g42 en cours avec **s = 0 ; 0** (les 2 dérivées mortes, β = 1,82 ; 3,41 sans effet) |
+
+P2 n = 500, graine 42 complète : FNO 8,796 / entiers 8,805 / β appris 8,713 (D1+D2 mortes) / entiers corrigé 8,797 / β appris corrigé 8,772 %.
