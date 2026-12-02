@@ -94,6 +94,12 @@ clés a et u, forme (2048, 1024)), script `src/generer_burgers_li_v1000.py` (sur
 `Peu_de_donnees_R1000_tel_quel_vs_corrige.ipynb` est adapté pour le lire (cellule 0 Drive, chargeur MIN_SIZES, nom du
 fichier). Sans Colab (RunPod) : copier le .mat dans ./data et ignorer la cellule Drive. Partie 3 = n_train 1000,
 σ = 0,05, 5 modèles × graines 42/108/888, test propre + test bruité. Leurs chiffres (+7,7 %) = repère seulement.
+Recherche du fichier d'origine (02/12, 17 h) : introuvable en ligne (Google, Hugging Face, Zenodo). Indice dans les
+sorties de leur Notebook 3 : fichier HDF5 de 3,2 Go, clés input / output / u0 / sigma / tau / gamma / visc / tspan / steps,
+output de forme (2048, 201, 1024) (201 instants, on garde le dernier). Leurs paramètres du champ initial (sigma, tau, gamma)
+et leur temps final (tspan) peuvent donc différer de notre recette. Nos erreurs sont ≈ 2 à 5× les leurs
+(n = 125 : 18,5 % contre 11 % ; n = 1800 : 2,6 % contre 0,54 %). Données vérifiées propres (pas d'oscillations, spectre résolu).
+Piste : demander le fichier ou ses paramètres aux auteurs (Mehouachi).
 
 ## Prochaines étapes (au 30/11)
 1. Analyser `Peu_de_donnees_R1000_tel_quel_vs_corrige.ipynb` (leurs données ν = 0,001, 5 modèles : FNO, entiers,
