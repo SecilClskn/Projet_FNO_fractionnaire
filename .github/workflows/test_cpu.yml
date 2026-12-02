@@ -1,0 +1,8 @@
+name: test-cpu
+on: [push, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: nproc && free -g && python3 --version
+      - run: pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu && python3 -c "import torch,time;x=torch.randn(8,64,1024);t=time.time();[torch.fft.irfft(torch.fft.rfft(x)) for _ in range(100)];print('ok',torch.__version__,time.time()-t)"
