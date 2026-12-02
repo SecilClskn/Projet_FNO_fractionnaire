@@ -7,3 +7,18 @@
 | Heure (Paris) | Avancement | Remarque |
 |---|---|---|
 | 02/12 12:53 | 0 / 15 | lancement (FNO seul, graine 42) |
+| 02/12 13:21 | 1 / 15 | FNO seul g42 : 5,432 % propre / 5,567 % bruité (21 min) |
+| 02/12 15:32 | 5 / 15 | graine 42 complète (5 modèles), FNO seul g108 en cours. Durées : FNO 21 min, entiers 26 min, β appris 33 min → fin estimée ≈ 19 h 50 |
+
+## Graine 42 (test propre / test bruité, %)
+
+| Modèle | Propre | Bruité | β | s | Dérivée morte |
+|---|---|---|---|---|---|
+| FNO seul | 5,432 | 5,567 | — | — | — |
+| Entiers figés (1 ; 2) | 5,410 | 5,553 | 1 ; 2 | 0 ; 1,35 | D1 |
+| β appris | 5,483 | 5,638 | 0,83 ; 1,67 | 0 ; 1,41 | D1 |
+| Entiers figés corrigé | 5,467 | 5,601 | 1 ; 2 | −0,01 ; 1,09 | aucune |
+| β appris corrigé | 5,510 | 5,637 | 2,42 ; 1,65 | −0,79 ; −1,60 | aucune |
+
+Repère publié (leurs données d'origine, test propre) : FNO 1,615 % / DEL-FNO 1,490 %. Nos données régénérées sont
+nettement plus difficiles (≈ 5,4 %, train ≈ 0,2 % → fort surapprentissage).
