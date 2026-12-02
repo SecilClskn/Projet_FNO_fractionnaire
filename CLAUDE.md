@@ -87,10 +87,18 @@ Conclusion actuelle (30/11) : sur Burgers, le gain vient des dérivées, pas du 
 partout) ; presque en choc, le petit gain disparaît avec le bruit et devient négatif sur un test bruité.
 On ne retrouve pas le +16,3 % de l'article ni le +7,7 % de leur Notebook 3 (en cours de vérification).
 
+**02/12 — données du Notebook 3 introuvables :** le fichier des auteurs (burgers_v1000_t200_r1024_N2048.mat, lien
+Google Drive de leur code) n'existe plus. Régénéré avec la recette de Li et al. 2020 (u0 ~ N(0, 625(−Δ+25I)^(−2)) sur
+[0, 1], ν = 0,001, T = 1, 2048 trajectoires, 1024 points) : `data/burgers_li_regenere_v1000_r1024_N2048.mat` (16 Mo,
+clés a et u, forme (2048, 1024)), script `src/generer_burgers_li_v1000.py` (sur GitHub). Le notebook
+`Peu_de_donnees_R1000_tel_quel_vs_corrige.ipynb` est adapté pour le lire (cellule 0 Drive, chargeur MIN_SIZES, nom du
+fichier). Sans Colab (RunPod) : copier le .mat dans ./data et ignorer la cellule Drive. Partie 3 = n_train 1000,
+σ = 0,05, 5 modèles × graines 42/108/888, test propre + test bruité. Leurs chiffres (+7,7 %) = repère seulement.
+
 ## Prochaines étapes (au 30/11)
 1. Analyser `Peu_de_donnees_R1000_tel_quel_vs_corrige.ipynb` (leurs données ν = 0,001, 5 modèles : FNO, entiers,
-   β appris, + les 2 « corrigés » = s sans relu). Partie 3 (1000 ex., σ = 0,05) lancée le 30/11 ; parties 1 (1800)
-   et 2 (125, 500) à lancer.
+   β appris, + les 2 « corrigés » = s sans relu). Partie 3 (1000 ex., σ = 0,05) **relancée le 02/12 sur RunPod**
+   avec les données régénérées (voir « RunPod » plus bas) ; parties 1 (1800) et 2 (125, 500) à lancer.
 2. Partie D (1024 points) : faite le 01/12, aucun gain (−2 à −3 %).
 3. Test dérivées mortes : DEL-FNO avec s = 0 fixé dès le départ (le gain sans bruit vient-il de l'initialisation ?).
 4. Tâche 3 : Burgers / chaleur fractionnaire avec le toolkit, même grille. Puis tâche 1 (u(t) → u(t+δt) + rollout).
@@ -102,6 +110,18 @@ On ne retrouve pas le +16,3 % de l'article ni le +7,7 % de leur Notebook 3 (en c
 - Données dans le Drive : `MyDrive/MLDM_donnees` (`burgers_data_R10.mat` 644 Mo, données ν = 0,001 des auteurs,
   `burgers_toolkit_nu0.01_N256.npz`, `burgers_toolkit_nu0.01_N1024.npz`). Les notebooks le copient
   dans `./data` au démarrage et y sauvegardent les résultats (CSV).
+- **RunPod (depuis le 02/12)** : pod GPU (RTX A5000) piloté par Claude en SSH depuis le PC de Secil.
+  - Clé SSH : `.ssh_runpod/id_ed25519` dans le dossier du projet sur le PC (**pas sur GitHub**). La clé publique
+    (`secil-mldm-runpod`) est dans les réglages RunPod et dans `~/.ssh/authorized_keys` du pod.
+  - Adresse du pod : `.ssh_runpod/pod.txt` (sur le PC). IP et port changent si le pod redémarre (onglet Connect →
+    « SSH over exposed TCP » ; celle en ssh.runpod.io ne permet pas scp). Le lien Jupyter du pod ne marche pas en script.
+  - Script : `runpod/run_peu_de_donnees.py` = cellules 2 à 9 + RÉGLAGES du notebook Peu_de_donnees, **code inchangé**,
+    sans la cellule Drive ; les CSV vont dans `./resultats`. Lancement : `python run_peu_de_donnees.py 3` (ou 1, 2).
+    Relancer saute les entraînements déjà dans le CSV.
+  - Sur le pod : `/workspace/fno/` (script, `data/burgers_li_regenere_v1000_r1024_N2048.mat`,
+    `resultats/peu_de_donnees_R1000_partie_3.csv`, journal du run `partie3.log`). Lancé avec nohup (tourne même
+    si la connexion coupe). Penser à arrêter le pod à la fin (facturé à l'heure).
+  - Suivi : `results/peu_de_donnees_R1000_partie_3.csv` (copie du CSV du pod) et `results/runpod_partie3_suivi.md`.
 - Ne jamais faire « Tout exécuter » sur un notebook qui contient plusieurs tests : lancer seulement la cellule voulue.
 - Après chaque test : ajouter les lignes dans `results/resultats.csv`
   (date, etape, dataset, modele, epochs, bruit, graine, params_k, erreur_test_pct, betas)
@@ -121,5 +141,6 @@ On ne retrouve pas le +16,3 % de l'article ni le +7,7 % de leur Notebook 3 (en c
   Notebook2_reproduction_bruit005, Notebook2_bruit005_test_bruite, Tache2_Burgers_choc (tâche 2),
   Grille_toolkit_Burgers_choc_modele_auteurs (grille A/B/C), Grille_toolkit_PARTIE_D_1024pts,
   Peu_de_donnees_R1000_tel_quel_vs_corrige, Kaggle_Grille_toolkit_PARTIE_A/B/C (pas utilisés)
+- runpod/ : scripts pour lancer les notebooks sur RunPod (run_peu_de_donnees.py)
 - results/ : resultats.csv, notes de tests, sorties de la grille toolkit (grille_toolkit_*.txt)
 - journal_de_bord.md : copie du journal en ligne (mise à jour le 30/11 ; la version en ligne fait foi)

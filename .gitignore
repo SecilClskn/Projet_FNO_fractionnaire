@@ -7,3 +7,7 @@ docs/
 external/
 .ipynb_checkpoints/
 __pycache__/
+
+# Clé SSH RunPod (secret) et journaux bruts
+.ssh_runpod/
+*.log
