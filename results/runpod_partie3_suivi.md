@@ -23,3 +23,20 @@
 Repère publié (leurs données d'origine, test propre) : FNO 1,615 % / DEL-FNO 1,490 %. Nos données régénérées sont
 nettement plus difficiles (≈ 5,4 %, train ≈ 0,2 % → fort surapprentissage).
 | 02/12 16:02 | 7 / 15 | parties 1 et 2 lancées en parallèle sur le même pod (GPU ≈ 95 % au lieu de 9 %) ; la partie 3 va ralentir un peu |
+| 02/12 16:54 | P3 : 8 / 15 ; P2 : 16 / 30 ; P1 : 1 / 15 | P2 n = 125 terminée ; fins estimées : P3 ≈ 20 h, P2 ≈ 20 h, P1 ≈ nuit (≈ 4 h du matin) |
+
+## Partie 2, n_train = 125, σ = 0 (terminée, 3 graines, test propre, %)
+
+| Modèle | g42 | g108 | g888 | Moyenne (± écart-type) |
+|---|---|---|---|---|
+| FNO seul | 18,32 | 18,42 | 18,70 | 18,48 (± 0,20) |
+| Entiers figés (1 ; 2) | 18,44 | 18,67 | 17,54 | 18,22 (± 0,60) |
+| β appris | 18,61 | 18,45 | 17,58 | 18,21 (± 0,55) |
+| Entiers figés corrigé | 18,50 | 18,58 | 17,54 | 18,21 (± 0,58) |
+| β appris corrigé | 18,58 | 18,61 | 17,56 | 18,25 (± 0,60) |
+
+Gain apparent ≈ +1,4 % pour les 4 modèles à dérivées, mais il vient de la seule graine 888 (FNO 18,70) ; sur 42 et 108
+le FNO seul est le meilleur. Aucune dérivée morte à n = 125. Repère publié (leurs données) : 11,00 / 10,99 %.
+
+## Partie 3, graine 108 (en cours) : FNO 4,98 / entiers 5,19 / β appris 5,15 % (test propre) — le FNO seul est le meilleur.
+## Partie 1, n = 1800 : FNO seul g42 = 2,57 % (repère publié 0,541 %).
