@@ -22,3 +22,4 @@
 
 Repère publié (leurs données d'origine, test propre) : FNO 1,615 % / DEL-FNO 1,490 %. Nos données régénérées sont
 nettement plus difficiles (≈ 5,4 %, train ≈ 0,2 % → fort surapprentissage).
+| 02/12 16:02 | 7 / 15 | parties 1 et 2 lancées en parallèle sur le même pod (GPU ≈ 95 % au lieu de 9 %) ; la partie 3 va ralentir un peu |

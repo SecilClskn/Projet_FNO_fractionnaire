@@ -98,7 +98,8 @@ fichier). Sans Colab (RunPod) : copier le .mat dans ./data et ignorer la cellule
 ## Prochaines étapes (au 30/11)
 1. Analyser `Peu_de_donnees_R1000_tel_quel_vs_corrige.ipynb` (leurs données ν = 0,001, 5 modèles : FNO, entiers,
    β appris, + les 2 « corrigés » = s sans relu). Partie 3 (1000 ex., σ = 0,05) **relancée le 02/12 sur RunPod**
-   avec les données régénérées (voir « RunPod » plus bas) ; parties 1 (1800) et 2 (125, 500) à lancer.
+   avec les données régénérées (voir « RunPod » plus bas) ; parties 1 (1800) et 2 (125, 500) lancées en parallèle
+   sur le même pod le 02/12 à 16 h (journaux partie1.log / partie2.log, CSV partie_1 / partie_2).
 2. Partie D (1024 points) : faite le 01/12, aucun gain (−2 à −3 %).
 3. Test dérivées mortes : DEL-FNO avec s = 0 fixé dès le départ (le gain sans bruit vient-il de l'initialisation ?).
 4. Tâche 3 : Burgers / chaleur fractionnaire avec le toolkit, même grille. Puis tâche 1 (u(t) → u(t+δt) + rollout).
