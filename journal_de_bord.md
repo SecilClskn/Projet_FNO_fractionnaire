@@ -644,3 +644,14 @@ Bruit sur les entrées d'entraînement (renouvelé à chaque passage) et de test
 5. Tâche 3 : Burgers / chaleur fractionnaire avec le toolkit, même grille.
 6. Demander à Bilal ses erreurs par graine (+15,2 % contre nos +10,2 %).
 7. Reporter les corrections des slides dans le rapport (13 janvier). Cas 2D seulement s'il reste du temps.
+
+## Tâche 3 : Burgers fractionnaire β = 1,5 (03/12)
+
+- Choix : même grille que le toolkit (mêmes départs u(0), 1024 points, T = 1, α = 1, 1200 trajectoires) ; seule l'équation change : β = 2 → β = 1,5.
+- **Problème à ν = 0,01 :** avec β = 1,5, la diffusion est plus faible aux hautes fréquences, donc le mur est beaucoup plus fin (il faudrait plus de 10 000 points). À 1024 points, les données sont cassées : ≈ 675 bosses par courbe (contre 4 pour β = 2), spectre qui s'empile à la coupure. ν = 0,05 : encore cassé (2 à 156 bosses).
+- **Décision : ν = 0,1** (mur aussi large qu'avec β = 2 et ν = 0,01). Données propres : 2,2 bosses en moyenne (1 à 5), spectre qui descend (mode 200 : 4,5e-5 du niveau des modes 1–4).
+- Fichier : `burgers_toolkit_frac_beta1.5_nu0.1_N1024.npz` (1200 × 21 × 1024, 94 Mo), u(0) identiques au fichier β = 2. Script : `src/generer_toolkit_burgers_frac_beta1.5_N1024.py`.
+- Notebook : `notebooks/Tache3_Burgers_fractionnaire_beta1.5.ipynb` (cases A/B/C + D, 3 modèles × 3 graines). Statut : à lancer.
+- À dire dans le rapport : ν n'est pas le même qu'en tâche 2 (0,1 contre 0,01), à cause de la résolution.
+- Vérif des données de la question 2 : choc, Li régénéré, toolkit 1024 propres ; toolkit 256 points : petites oscillations (Gibbs) dues à la troncature spectrale du toolkit (écart moyen 0,1 % de l'amplitude, max 3 % près du mur) → une phrase dans le rapport.
+- Suivi des tests : tableau « Grille des tests FNO » (https://claude.ai/artifact/JGfgFqtM9GkE8BMv1c95rg).

@@ -114,14 +114,14 @@ Piste : demander le fichier ou ses paramètres aux auteurs (Mehouachi).
    données régénérées) → `results/peu_de_donnees_R1000_resultats_finaux.md`. À analyser / mettre dans le journal et le rapport.
 2. Partie D (1024 points) : faite le 01/12, aucun gain (−2 à −3 %).
 3. Test dérivées mortes : DEL-FNO avec s = 0 fixé dès le départ (le gain sans bruit vient-il de l'initialisation ?).
-4. Tâche 3 : Burgers / chaleur fractionnaire avec le toolkit, même grille. Puis tâche 1 (u(t) → u(t+δt) + rollout).
+4. Tâche 3 : Burgers fractionnaire β = 1,5 avec le toolkit, même grille, mais **ν = 0,1** (à ν = 0,01 données cassées à 1024 points). Données prêtes le 03/12 (`burgers_toolkit_frac_beta1.5_nu0.1_N1024.npz`), notebook `Tache3_Burgers_fractionnaire_beta1.5.ipynb` à lancer. Puis tâche 1 (u(t) → u(t+δt) + rollout).
 5. Demander à Bilal ses erreurs par graine (+15,2 % contre nos +10,2 %).
 6. Rapport (13 janvier) : y mettre les corrections des slides (les slides ne changent plus). 2D seulement s'il reste du temps.
 
 ## Comment on travaille
 - Calculs sur **Google Colab** (forfait payant : GPU L4 conseillé ; fermer la session après chaque run).
 - Données dans le Drive : `MyDrive/MLDM_donnees` (`burgers_data_R10.mat` 644 Mo, données ν = 0,001 des auteurs,
-  `burgers_toolkit_nu0.01_N256.npz`, `burgers_toolkit_nu0.01_N1024.npz`). Les notebooks le copient
+  `burgers_toolkit_nu0.01_N256.npz`, `burgers_toolkit_nu0.01_N1024.npz`, `burgers_toolkit_frac_beta1.5_nu0.1_N1024.npz`). Les notebooks le copient
   dans `./data` au démarrage et y sauvegardent les résultats (CSV).
 - **RunPod (depuis le 02/12)** : pod GPU (RTX A5000) piloté par Claude en SSH depuis le PC de Secil.
   - Clé SSH : `.ssh_runpod/id_ed25519` dans le dossier du projet sur le PC (**pas sur GitHub**). La clé publique
