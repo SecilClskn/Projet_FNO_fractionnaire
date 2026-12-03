@@ -56,3 +56,5 @@ s = 0 ; 0, donc le modèle n'utilise plus aucune dérivée — ses 1 % d'avance 
 | 02/12 18:06 | P3 : 11 / 15 ; P2 : 21 / 30 ; P1 : 2 / 15 | P3 FNO g888 = 5,925 / 6,025 % ; P2 n = 500 : graine 42 finie, FNO g108 = 9,310 % ; P1 « β appris » g42 en cours avec **s = 0 ; 0** (les 2 dérivées mortes, β = 1,82 ; 3,41 sans effet) |
 
 P2 n = 500, graine 42 complète : FNO 8,796 / entiers 8,805 / β appris 8,713 (D1+D2 mortes) / entiers corrigé 8,797 / β appris corrigé 8,772 %.
+
+| 03/12 10:25 | **TERMINÉ** : P3 15 / 15, P2 30 / 30, P1 15 / 15 | P3 finie ≈ 19 h 40 le 02/12, P2 ≈ 20 h 10, P1 ≈ 3 h 55 le 03/12. Résultats : `peu_de_donnees_R1000_resultats_finaux.md` |

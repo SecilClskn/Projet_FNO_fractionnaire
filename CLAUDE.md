@@ -83,6 +83,13 @@ graines 42/108/888, 1000/200) — gain contre FNO, test propre / bruité :
 Sorties publiées des auteurs (3 graines, test propre, 1024 points) : Notebook 3 (ν = 0,001) +2,4 % sans bruit,
 +7,7 % à σ = 0,05 ; peu de données (125 / 500) +0,1 / −4,0 %. Aucun de leurs notebooks ne teste les entiers figés.
 
+Peu_de_donnees R1000 (03/12, données régénérées, leur code, graines 42/108/888, 5 modèles) — test propre, FNO / entiers / β appris :
+- n = 125 : 18,48 / 18,22 / 18,21 % ; n = 500 : 9,08 / 8,88 / 8,89 % ; n = 1800 : 2,70 / 2,59 / 2,60 % (gains +1,4 à +4,7 %).
+- n = 1000, σ = 0,05 : 5,45 / 5,46 / 5,49 % (test bruité 5,60 / 5,60 / 5,64 %) → aucun gain, pas de +7,7 %.
+- Entiers = β appris partout ; corrigé (sans relu) = tel quel partout.
+- Les gains sans bruit ne viennent pas des dérivées : à n = 1800 leur DEL-FNO a les **2 dérivées mortes dans les 3 graines**
+  et gagne quand même +3,7 % ; le gain vient surtout d'une graine où le FNO seul tombe mal (variabilité d'initialisation).
+
 Conclusion actuelle (30/11) : sur Burgers, le gain vient des dérivées, pas du fractionnaire (entiers = appris
 partout) ; presque en choc, le petit gain disparaît avec le bruit et devient négatif sur un test bruité.
 On ne retrouve pas le +16,3 % de l'article ni le +7,7 % de leur Notebook 3 (en cours de vérification).
@@ -103,9 +110,8 @@ Piste : demander le fichier ou ses paramètres aux auteurs (Mehouachi).
 
 ## Prochaines étapes (au 30/11)
 1. Analyser `Peu_de_donnees_R1000_tel_quel_vs_corrige.ipynb` (leurs données ν = 0,001, 5 modèles : FNO, entiers,
-   β appris, + les 2 « corrigés » = s sans relu). Partie 3 (1000 ex., σ = 0,05) **relancée le 02/12 sur RunPod**
-   avec les données régénérées (voir « RunPod » plus bas) ; parties 1 (1800) et 2 (125, 500) lancées en parallèle
-   sur le même pod le 02/12 à 16 h (journaux partie1.log / partie2.log, CSV partie_1 / partie_2).
+   β appris, + les 2 « corrigés » = s sans relu). **FAIT le 03/12 sur RunPod** (parties 1, 2, 3 = 60 entraînements,
+   données régénérées) → `results/peu_de_donnees_R1000_resultats_finaux.md`. À analyser / mettre dans le journal et le rapport.
 2. Partie D (1024 points) : faite le 01/12, aucun gain (−2 à −3 %).
 3. Test dérivées mortes : DEL-FNO avec s = 0 fixé dès le départ (le gain sans bruit vient-il de l'initialisation ?).
 4. Tâche 3 : Burgers / chaleur fractionnaire avec le toolkit, même grille. Puis tâche 1 (u(t) → u(t+δt) + rollout).
