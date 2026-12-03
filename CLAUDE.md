@@ -118,6 +118,13 @@ Piste : demander le fichier ou ses paramètres aux auteurs (Mehouachi).
 5. Demander à Bilal ses erreurs par graine (+15,2 % contre nos +10,2 %).
 6. Rapport (13 janvier) : y mettre les corrections des slides (les slides ne changent plus). 2D seulement s'il reste du temps.
 
+### À faire plus tard (03/12, à lancer quand Secil le dira ; d'abord comprendre les résultats Peu_de_donnees)
+- Test de l'initialisation : DEL-FNO avec s = 0 figé dès le départ. S'il fait aussi bien que DEL-FNO, le gain vient du
+  point de départ du réseau et pas des dérivées. Quelques runs.
+- Calibrer les données régénérées (nos erreurs 2 à 5× les leurs : FNO 1800 ex. 2,70 % contre 0,54 %) : quelques versions
+  avec des amplitudes de départ différentes, un FNO seul à 1800 exemples chacune (3 graines, ~10 min/run), garder celle
+  à ≈ 0,54 %, relancer la partie 3 dessus. Réglages du script Li et al. (σ = 7², τ = 7, γ = 2,5) non vérifiés.
+
 ## Comment on travaille
 - Calculs sur **Google Colab** (forfait payant : GPU L4 conseillé ; fermer la session après chaque run).
 - Données dans le Drive : `MyDrive/MLDM_donnees` (`burgers_data_R10.mat` 644 Mo, données ν = 0,001 des auteurs,
